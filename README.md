@@ -62,5 +62,6 @@ Support Docs Copilot enables users to upload PDF documents and ask natural langu
 
 ## Screenshot
 
-*<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/02308fa2-3613-4ae4-b09d-44c0e2504505" />
+*<img width="1920" height="920" alt="Screenshot (373)" src="https://github.com/user-attachments/assets/cf111710-e9c2-4a98-a426-93db5bdc0837" />
+
 *
