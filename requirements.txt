@@ -1,0 +1,6 @@
+Flask
+chromadb
+PyMuPDF
+groq
+python-dotenv
+sentence-transformers

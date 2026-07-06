@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Support Docs Copilot</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>Support Docs Copilot</h1>
+
+            <div class="subtitle">
+                AI-powered document assistant
+            </div>
+
+        </div>
+
+        <!-- Document Manager -->
+
+<div class="document-manager">
+
+    <h3>📂 Documents</h3>
+
+    <div class="upload-row">
+
+    <label for="pdfFile" class="custom-file-upload">
+
+        📂 Choose PDF
+
+    </label>
+
+    <input
+        type="file"
+        id="pdfFile"
+        accept=".pdf"
+        multiple
+        hidden>
+
+    <span id="file-name">
+
+        No file selected
+
+    </span>
+
+    <button onclick="uploadPDF()">
+
+        Upload
+
+    </button>
+
+</div>
+
+    <div class="divider"></div>
+
+    <div id="document-list">
+
+        <div class="empty-doc">
+
+            No documents uploaded yet.
+
+        </div>
+
+    </div>
+
+</div>
+
+        
+
+        <!-- Chat Area -->
+
+        <div id="chat-box">
+
+        </div>
+
+        <!-- Input Area -->
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask a question about your documents...">
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
